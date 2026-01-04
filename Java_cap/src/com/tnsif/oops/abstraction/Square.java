@@ -1,0 +1,24 @@
+package com.tnsif.oops.abstraction;
+
+public class Square extends Shape {
+
+    private float side;
+
+    public Square() {
+        side = 2.0f;
+    }
+
+    public Square(float side) {
+        this.side = side;
+    }
+
+    @Override
+    void calArea() {
+        area = side * side;
+    }
+
+    @Override
+    void show() {
+        System.out.println("Square Area = " + area);
+    }
+}
